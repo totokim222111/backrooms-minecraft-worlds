@@ -7,6 +7,7 @@ The places of our films as worlds you can walk through. Free, for Minecraft: Jav
 | **The Painted Backrooms** | 54 | [The Backrooms, but Every Room Is a Famous Painting](https://www.youtube.com/watch?v=Gm00juALVWc) | [The-Painted-Backrooms.zip](https://github.com/totokim222111/backrooms-minecraft-worlds/releases/latest/download/The-Painted-Backrooms.zip) (62 MB) |
 | **Twenty-Four Floors to Christmas** | 47 | [The Backrooms Christmas Tree Never Ends](https://www.youtube.com/watch?v=a-pVOEcYUQY) | [Twenty-Four-Floors-to-Christmas.zip](https://github.com/totokim222111/backrooms-minecraft-worlds/releases/latest/download/Twenty-Four-Floors-to-Christmas.zip) (22 MB) |
 | **The Castle Without an End** | 16 | [The Infinity Castle Is a Backrooms Level](https://www.youtube.com/watch?v=7irUJjzNoLU), from 2 January 2027 | [The-Castle-Without-an-End.zip](https://github.com/totokim222111/backrooms-minecraft-worlds/releases/latest/download/The-Castle-Without-an-End.zip) (20 MB) |
+| **Sixteen Times Bigger** | 24 | [The Backrooms Never Stop Zooming Out](https://www.youtube.com/watch?v=E2062ymSH_0), from 29 December 2026 | [Sixteen-Times-Bigger.zip](https://github.com/totokim222111/backrooms-minecraft-worlds/releases/latest/download/Sixteen-Times-Bigger.zip) (12 MB) |
 
 ## Install
 
@@ -48,6 +49,12 @@ A tree with 24 floors, one for each day, made out of 31 million blocks. Nearly e
 ![The Castle Without an End](pictures/castle.jpg)
 
 16 halls of a wooden castle that never stops, made out of 35 million blocks. In most of them you stand on a small wooden deck in the air. Fly.
+
+### Sixteen Times Bigger
+
+![Sixteen Times Bigger](pictures/bigger.jpg)
+
+24 places made out of 20 million blocks. In the film every place is one small thing in the next one: a yellow room is a brick, the hotel is a candle on a cake, the night sky is the inside of a plastic ball. Here each of them stands on its own, at the size where you can walk through it. A shining door in front of you leads on into the next and bigger place, all the way round and back to the first room. Look for the red chair.
 
 ## How they were made
 
