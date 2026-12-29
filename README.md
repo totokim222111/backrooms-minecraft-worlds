@@ -8,6 +8,7 @@ The places of our films as worlds you can walk through. Free, for Minecraft: Jav
 | **Twenty-Four Floors to Christmas** | 47 | [The Backrooms Christmas Tree Never Ends](https://www.youtube.com/watch?v=a-pVOEcYUQY) | [Twenty-Four-Floors-to-Christmas.zip](https://github.com/totokim222111/backrooms-minecraft-worlds/releases/latest/download/Twenty-Four-Floors-to-Christmas.zip) (22 MB) |
 | **The Castle Without an End** | 16 | [The Infinity Castle Is a Backrooms Level](https://www.youtube.com/watch?v=7irUJjzNoLU), from 2 January 2027 | [The-Castle-Without-an-End.zip](https://github.com/totokim222111/backrooms-minecraft-worlds/releases/latest/download/The-Castle-Without-an-End.zip) (20 MB) |
 | **Sixteen Times Bigger** | 24 | [The Backrooms Never Stop Zooming Out](https://www.youtube.com/watch?v=E2062ymSH_0), from 29 December 2026 | [Sixteen-Times-Bigger.zip](https://github.com/totokim222111/backrooms-minecraft-worlds/releases/latest/download/Sixteen-Times-Bigger.zip) (12 MB) |
+| **Every Door Behind You** | 6 | [Don't Look Back: Each Door Makes the Backrooms Twice as Big](https://www.youtube.com/watch?v=WB8C7sAbGiI), from 6 January 2027 | [Every-Door-Behind-You.zip](https://github.com/totokim222111/backrooms-minecraft-worlds/releases/latest/download/Every-Door-Behind-You.zip) (1 MB) |
 
 ## Install
 
@@ -55,6 +56,12 @@ A tree with 24 floors, one for each day, made out of 31 million blocks. Nearly e
 ![Sixteen Times Bigger](pictures/bigger.jpg)
 
 24 places made out of 20 million blocks. In the film every place is one small thing in the next one: a yellow room is a brick, the hotel is a candle on a cake, the night sky is the inside of a plastic ball. Here each of them stands on its own, at the size where you can walk through it. A shining door in front of you leads on into the next and bigger place, all the way round and back to the first room. Look for the red chair.
+
+### Every Door Behind You
+
+![Every Door Behind You](pictures/doors.jpg)
+
+Six places made out of 2.8 million blocks. In the film everything behind a door doubles while you look at it. Without a mod nothing can grow, so every size stands here for itself. You walk through nine doors that are all the same. Then you look back: seven doors one behind the other, 1, 2, 4, 8, 16, 32 and 64 times as big, and you can walk through all of them. The next place has the same seven lying flat above each other, and you may jump: one step off the edge and you fall through all of them. The last opening is as small as at home, and nothing hurts there. After that come the first room at sixteen times its size, the mountains that are the pixels of its carpet with somebody standing in them, and a plain where nothing is left to see. A shining door leads on from each place into the next one.
 
 ## How they were made
 
